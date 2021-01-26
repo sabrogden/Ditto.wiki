@@ -152,3 +152,12 @@ if(clip.DescriptionMatchesRegex("CF_DIB") == 1)
 
 return false;
 ~~~
+
+<br>
+6) Remove invalid file name characters \/:"*?<>|
+
+~~~
+clip.AsciiTextReplaceRegex("[\\\\/:\"*?<>|]+", "_");
+
+return false
+~~~
