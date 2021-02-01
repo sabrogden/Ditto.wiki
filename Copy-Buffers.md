@@ -1,4 +1,4 @@
-With copy buffers up to 3 buffers can be defined.  The goal is to have each buffer work independently from the standard copy/paste.  So you can have data saved on the standard windows clipboard, allowing you to paste that with ctrl-v and have separate data stored in buffer 1 and paste that separate from ctrl-v.
+With copy buffers up to 3 buffers can be defined, Options - Copy Buffers.  The goal is to have each buffer work independently from the standard copy/paste.  So you can have data saved on the standard windows clipboard, allowing you to paste that with ctrl-v and have separate data stored in buffer 1 and paste that separate from ctrl-v.
 
 ### Windows clipboard Data, paste: ctrl-v, copy: ctrl-c
 `windows data`
