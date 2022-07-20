@@ -25,3 +25,6 @@ The following command line options are available in Ditto.  The path to Ditto.ex
         <br>- Pastes the clip by the id, clip id can be found in the window title of the clip properties
         <br>- You can also post a message to Ditto window ::PostMessage(hWnd, 1257, (clip id), 0)
         <br>- (as of version 3.24.180.0)
+
+8) **Ditto.exe /Exit** (added in version 3.24.229 1-20-2022)
+        <br>- Closes Ditto's window
